@@ -2,6 +2,12 @@
 
 A grid-based multi-agent simulation where autonomous agents gather resources, form alliances, betray each other, and compete under game-theoretic incentives.
 
+## <img src="designs/snitchilibrium-header.svg" width="28" height="28" alt="" /> Sample view
+
+[![Snitchilibrium dashboard showing the arena, leaderboard, active alliances, and the selected Berserker's traits](docs/images/sample-view.png)](docs/images/sample-view.png)
+
+Cooperate. Compete. Betray. Inspect agents and follow their alliances as strategies emerge. Click the screenshot for the full-size view.
+
 ## Run
 
 ```bash
