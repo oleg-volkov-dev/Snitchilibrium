@@ -5,6 +5,7 @@ import { ConfigPanel } from './components/ConfigPanel/ConfigPanel'
 import { WinnerBanner } from './components/WinnerBanner/WinnerBanner'
 import { RightPanel } from './components/RightPanel/RightPanel'
 import { useSimulationStore } from './store/simulationStore'
+import brandIcon from '../designs/snitchilibrium-header.svg'
 import styles from './App.module.css'
 
 export function App() {
@@ -19,8 +20,8 @@ export function App() {
       <WinnerBanner />
       <header className={styles.header}>
         <div className={styles.brand}>
-          <span className={styles.mark} aria-hidden="true">S<span>↗</span></span>
-          <div>
+          <img className={styles.mark} src={brandIcon} width="42" height="42" alt="" />
+          <div className={styles.brandText}>
             <h1 className={styles.title}>Snitchilibrium<span className={styles.version}>SANDBOX</span></h1>
             <p className={styles.subtitle}>Cooperate. Compete. Betray. Watch strategy emerge.</p>
           </div>

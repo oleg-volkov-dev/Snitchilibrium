@@ -12,33 +12,27 @@
   gap: 20px;
   padding: 22px 28px;
   border-bottom: 1px solid var(--border);
-  background: #0d1420b3;
+  background: linear-gradient(110deg, #54dfc408, transparent 55%), #0d1420b3;
 }
 
 .brand {
   display: flex;
   align-items: center;
   gap: 13px;
+  min-width: 0;
 }
 
 .mark {
-  display: grid;
-  place-items: center;
-  position: relative;
+  display: block;
+  flex-shrink: 0;
   width: 42px;
   height: 42px;
-  background: #9cf3d5;
-  border-radius: 12px;
-  color: #102b25;
-  font-size: 26px;
-  font-weight: 800;
+  border-radius: 11px;
+  box-shadow: 0 3px 14px #54dfc414;
 }
 
-.mark > span {
-  position: absolute;
-  font-size: 13px;
-  right: 4px;
-  top: 2px;
+.brandText {
+  min-width: 0;
 }
 
 .title {
@@ -63,6 +57,7 @@
 
 .subtitle {
   font-size: 12px;
+  line-height: 1.5;
   color: var(--muted);
   margin: 5px 0 0;
 }
@@ -74,6 +69,10 @@
   color: #a6b6ca;
   font-size: 12px;
   white-space: nowrap;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #0b121d66;
 }
 
 .status > span {
@@ -85,6 +84,7 @@
 
 .live {
   color: #9cf3d5;
+  border-color: #54dfc433;
 }
 
 .live > span {
